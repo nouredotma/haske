@@ -11,7 +11,7 @@ const caveat = Caveat({ subsets: ["latin"], variable: "--font-caveat" })
 export const metadata: Metadata = {
   metadataBase: new URL("https://haskepro.vercel.app"),
   title: {
-    default: "L U Z",
+    default: "Haske",
     template: "%s | Haske",
   },
   description: "Streamline your contract workflows and accelerate deal closure with intelligent automation. Turn agreements into motion with Haske, the modern platform for contract management.",
